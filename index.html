@@ -213,7 +213,7 @@
         </div>
 
         <div class="card">
-            <h2 class="card-title">📝 Compose Notification</h2>
+            <h2 class="card-title">Compose Notification</h2>
             <form id="notificationForm">
                 <input type="hidden" id="notificationId">
                 <div class="form-group">
@@ -227,19 +227,19 @@
                 <div class="form-group">
                     <label for="status">Initial Status</label>
                     <select id="status">
-                        <option value="unread">Unread 🔴</option>
-                        <option value="read">Read 🟢</option>
+                        <option value="unread">Unread</option>
+                        <option value="read">Read</option>
                     </select>
                 </div>
                 <div class="form-actions">
-                    <button type="submit" class="btn">🚀 Send Notification</button>
+                    <button type="submit" class="btn">Send Notification</button>
                     <button type="button" class="btn btn-secondary" onclick="resetForm()">Clear</button>
                 </div>
             </form>
         </div>
 
         <div class="card">
-            <h2 class="card-title">🗂️ Notification Log</h2>
+            <h2 class="card-title">Notification Log</h2>
             <div class="table-responsive">
                 <table>
                     <thead>
@@ -252,7 +252,6 @@
                         </tr>
                     </thead>
                     <tbody id="notificationTableBody">
-                        <!-- Rows will be added here via JS -->
                     </tbody>
                 </table>
             </div>
@@ -342,7 +341,6 @@
             document.getElementById('message').value = message.replace(/&quot;/g, '"');
             document.getElementById('status').value = status;
             
-            // Scroll to top
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
